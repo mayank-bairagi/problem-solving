@@ -38,13 +38,13 @@ Everyone looked at Sonu.
 
 Sonu looked at the floor. Then, because Harpreet was waiting, he looked up.
 
-"Yes, madam. Since February. And I have trained Deepak and Arif from machine six and machine seven. And..." he hesitated, "and Meera madam says when Edgewise starts the certificate, I can be the first."
+"Yes, madam. Since February. And I have trained Deepak and Arif from machine six and machine seven. And..." he hesitated, "and Meera madam says when Klyff starts the certificate, I can be the first."
 
 "Met," said Harpreet, and she did not make a mark this time. She just underlined it.
 
 ---
 
-The order was signed that evening: eleven more cells, one for every machine, installed over six months. Robot-arm hardware from Siddhi Motion. Edge boxes and AI from Edgewise. The platform from the new little company the three partners now owned together, which Ritu had named over the phone in about four seconds: *Kahani*, the Hindi word for *story*.
+The order was signed that evening: eleven more cells, one for every machine, installed over six months. Robot-arm hardware from Shreyansh Automation. Edge boxes and AI from Klyff. The platform from the new little company the three partners now owned together, which Ritu had named over the phone in about four seconds: *Kahani*, the Hindi word for *story*.
 
 "Because every part has one," she'd said. "Obviously."
 
@@ -76,9 +76,9 @@ He thought about the four hundred thousand events per second at his old job, and
 
 That night, Nitin sent a photo to the group chat.
 
-It was the godown in Palam Vihar, late, under the tube light. In the middle of the floor stood a new crate from Kaitong, taller than the first. Through the open side, they could see something different: not one arm but two, mounted on a narrow base, with small cameras where a person's eyes would be.
+It was the godown in Palam Vihar, late, under the tube light. In the middle of the floor stood a new crate from Leadshine, taller than the first. Through the open side, they could see something different: not one arm but two, mounted on a narrow base, with small cameras where a person's eyes would be.
 
-*Kaitong's new prototype,* Nitin wrote. *Two arms. Cameras built in. They say you can teach it a new job by showing it, not by programming it. Like teaching a new boy on the shop floor. They want to know if anyone in India wants to test it.*
+*Leadshine's new prototype,* Nitin wrote. *Two arms. Cameras built in. They say you can teach it a new job by showing it, not by programming it. Like teaching a new boy on the shop floor. They want to know if anyone in India wants to test it.*
 
 A minute later, Vikas replied from Toronto:
 

@@ -90,7 +90,7 @@ for i, p in enumerate(plants):
     b += label(x + 150, 400, "edge box learns locally", 15, fill="#444")
     b += arrow(x + 110, 298, 440 + i * 80 - 40, 182)
     b += arrow(560 + i * 80 - 120, 182, x + 190, 298, dash=True)
-b += box(330, 80, 380, 100, "Edgewise (Toronto)", "combines every plant's lessons", ts=22)
+b += box(330, 80, 380, 100, "Klyff (Toronto)", "combines every plant's lessons", ts=22)
 b += label(520, 470, "Solid arrows: small model updates go up.   Dashed: the improved model comes back.", 17, italic=True)
 b += label(520, 500, "No plant ever sees another plant's parts.", 17, italic=True)
 svg("06-federated.svg", 530, b)
@@ -99,13 +99,13 @@ svg("06-federated.svg", 530, b)
 b = label(520, 38, "A warning becomes a decision", 24, bold=True)
 top = [("Edge warning", "spindle: 4–7 days", GREY), ("Assistant", "asks real sources", "#fff"),
        ("Repair window", "Wed night, with sources", "#fff"), ("Bhupinder", "decides, opens it", GREY),
-       ("Siddhi van", "bearing kit in 2 h", "#fff")]
+       ("Shreyansh van", "bearing kit in 2 h", "#fff")]
 xs = [15, 222, 429, 636, 843]
 for (t, s, f), x in zip(top, xs):
     b += box(x, 80, 182, 90, t, s, fill=f, ts=20)
 for x in xs[:-1]:
     b += arrow(x + 182, 125, x + 205, 125)
-srcs = [("Cell history", "warnings, cycles"), ("Production plan", "orders due"), ("Maintenance log", "last repairs"), ("Siddhi stock", "spares in godown")]
+srcs = [("Cell history", "warnings, cycles"), ("Production plan", "orders due"), ("Maintenance log", "last repairs"), ("Shreyansh stock", "spares in godown")]
 for i, (t, s) in enumerate(srcs):
     x = 15 + i * 257
     b += box(x, 270, 240, 80, t, s, ts=20)
@@ -135,10 +135,10 @@ svg("08-two-stories.svg", 450, b)
 # ---------- Ch 9: who owns what ----------
 b = label(520, 38, "Who owns what", 24, bold=True)
 b += box(370, 70, 300, 90, "Harpreet", "the customer", fill=GREY, ts=24)
-b += box(320, 220, 400, 100, "Siddhi Motion (Nitin)", "the front door · one bill · 2 a.m. van", ts=22)
+b += box(320, 220, 400, 100, "Shreyansh Automation (Nitin)", "the front door · one bill · 2 a.m. van", ts=22)
 b += arrow(520, 218, 520, 164)
 b += label(530, 195, "one relationship", 15, anchor="start", fill="#444")
-parts = [("Arm, fence, spares", "owned by Siddhi"), ("Edge box and AI models", "owned by Edgewise"), ("New platform company", "owned by all three")]
+parts = [("Arm, fence, spares", "owned by Shreyansh"), ("Edge box and AI models", "owned by Klyff"), ("New platform company", "owned by all three")]
 for i, (t, s) in enumerate(parts):
     x = 30 + i * 340
     b += box(x, 400, 320, 90, t, s, fill=GREY if i == 2 else "#fff", ts=21)

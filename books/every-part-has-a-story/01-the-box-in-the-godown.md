@@ -20,7 +20,7 @@ On the third day of the wedding, when the music was too loud and the food was to
 
 "Good. Come with me. I want to show you something."
 
-Nitin Vaishnav was forty-one, round-faced, and always on the phone. He ran a small company called *Siddhi Motion* from a two-floor building in Palam Vihar. On paper, Siddhi Motion was the official North India partner of *Kaitong*, a big Chinese maker of motors and drives. In real life, it was Nitin, four salesmen, two technicians, an accountant called Mrs. Batra, and a godown full of boxes.
+Nitin Vaishnav was forty-one, round-faced, and always on the phone. He ran a small company called *Shreyansh Automation* from a two-floor building in Palam Vihar. On paper, Shreyansh Automation was the official North India partner of *Leadshine*, a big Chinese maker of motors and drives. In real life, it was Nitin, four salesmen, two technicians, an accountant called Mrs. Batra, and a godown full of boxes.
 
 Mayank had visited the godown once before, years ago. It had been full of stepper motors, the small square motors that move the head of a 3D printer or the table of a laser cutter. Nitin sold them by the thousand to machine builders across Punjab, Haryana and Rajasthan.
 
@@ -30,7 +30,7 @@ Tonight the godown smelled the same: cardboard, machine oil, and the incense Mrs
 
 A crate as tall as a man, with one side open. Inside, folded like a sleeping bird, was a robot arm. Six joints. White and blue. A small screen on the base.
 
-"Kaitong's first industrial arm," said Nitin, patting it like a horse. "Ten-kilo payload. Reach of one metre and forty. Repeatability of point-zero-three millimetre. Half the price of the Japanese arms."
+"Leadshine's first industrial arm," said Nitin, patting it like a horse. "Ten-kilo payload. Reach of one metre and forty. Repeatability of point-zero-three millimetre. Half the price of the Japanese arms."
 
 "It's beautiful," said Mayank, and meant it.
 
@@ -42,7 +42,7 @@ A crate as tall as a man, with one side open. Inside, folded like a sleeping bir
 
 They sat on two motor boxes and drank tea from paper cups.
 
-"Kaitong wants me to sell twenty of these in the first year," Nitin said. "To auto-parts makers. Manesar, Bawal, Dharuhera, all the plants that supply the car companies. I have the contacts. Half of them already buy my servo drives."
+"Leadshine wants me to sell twenty of these in the first year," Nitin said. "To auto-parts makers. Manesar, Bawal, Dharuhera, all the plants that supply the car companies. I have the contacts. Half of them already buy my servo drives."
 
 "So what's the problem?"
 

@@ -73,7 +73,7 @@ The fix took a week, and it was not one fix but three.
 
 "He's faster than me," Meera told Mayank on the phone. "And more careful. He says it's because he knows what a burr feels like at three in the morning."
 
-Meera sent those nine hundred labelled images to Toronto. Edgewise retrained the model on them: the old dull-coolant images *and* the new shiny ones. The new model went back to the edge box on Sunday night.
+Meera sent those nine hundred labelled images to Toronto. Klyff retrained the model on them: the old dull-coolant images *and* the new shiny ones. The new model went back to the edge box on Sunday night.
 
 **Third, the rule.** Mayank added one line to the platform: if the red-bin rate on any cell rises above double its normal level for more than two hours, send a message to Bhupinder, Meera and him. "We found this problem in four days because Bhupinder looked in the red bin," he said. "Next time, the system should look first."
 

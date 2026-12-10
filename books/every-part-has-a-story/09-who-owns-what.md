@@ -15,11 +15,11 @@ And then, that night, the three of them nearly broke up.
 
 It started with Vikas.
 
-"Great news," he said. "Really great. Now, a few practical things. For the proposal, I'd like it to go out on Edgewise letterhead. We're the AI company; this is an AI solution. It'll help us in India to have our name at the front."
+"Great news," he said. "Really great. Now, a few practical things. For the proposal, I'd like it to go out on Klyff letterhead. We're the AI company; this is an AI solution. It'll help us in India to have our name at the front."
 
 Nitin's face changed. Mayank saw it happen, a small shutter closing.
 
-"Harpreet madam has bought from Siddhi Motion for six years," Nitin said slowly. "She signed the pilot with Siddhi Motion. The arm is Siddhi's. The van that came at two in the morning was Siddhi's. The bearing was from my godown."
+"Harpreet madam has bought from Shreyansh Automation for six years," Nitin said slowly. "She signed the pilot with Shreyansh Automation. The arm is Shreyansh's. The van that came at two in the morning was Shreyansh's. The bearing was from my godown."
 
 "Of course, of course," said Vikas. "Nobody's forgetting that. But in terms of positioning—"
 
@@ -57,23 +57,23 @@ It took two hours and four rounds of tea. The table they ended up with looked li
 
 | What the customer pays for | Who builds and owns it | Who answers at 2 a.m. | Who carries the risk |
 |---|---|---|---|
-| Arm, gripper, fence, installation | Siddhi Motion | Siddhi Motion | Siddhi Motion (hardware warranty) |
-| Spares and yearly maintenance | Siddhi Motion | Siddhi Motion | Siddhi Motion |
-| Edge box, camera, AI models | Edgewise Labs | Edgewise (Meera), with Siddhi as first responder on site | Edgewise (model accuracy) |
+| Arm, gripper, fence, installation | Shreyansh Automation | Shreyansh Automation | Shreyansh Automation (hardware warranty) |
+| Spares and yearly maintenance | Shreyansh Automation | Shreyansh Automation | Shreyansh Automation |
+| Edge box, camera, AI models | Klyff | Klyff (Meera), with Shreyansh as first responder on site | Klyff (model accuracy) |
 | Platform: part history, dashboards, assistant | A **new company**, owned by all three | Mayank | The new company |
-| The customer relationship and the single bill | Siddhi Motion | Siddhi Motion | Shared, as per a written agreement |
+| The customer relationship and the single bill | Shreyansh Automation | Shreyansh Automation | Shared, as per a written agreement |
 
-![Who owns what: Siddhi is the front door; each partner owns one layer](diagrams/09-who-owns-what.svg)
+![Who owns what: Shreyansh is the front door; each partner owns one layer](diagrams/09-who-owns-what.svg)
 
 "A new company?" said Nitin.
 
-"For the platform," said Mayank. "Not on my personal cloud account. Not on Edgewise's. A small company that all three of us own. The platform is what connects the arm and the AI and the customer. If it belongs to any one of us, the other two are always nervous. If it belongs to all three, everyone protects it."
+"For the platform," said Mayank. "Not on my personal cloud account. Not on Klyff's. A small company that all three of us own. The platform is what connects the arm and the AI and the customer. If it belongs to any one of us, the other two are always nervous. If it belongs to all three, everyone protects it."
 
-Vikas thought about it. "Edgewise keeps its AI and its models. You don't own those."
+Vikas thought about it. "Klyff keeps its AI and its models. You don't own those."
 
 "Agreed. And the new company doesn't own Nitin's arm or his customers."
 
-"And I," said Nitin slowly, "am the front door. The customer calls me. The bill comes from me. The name on the proposal is *Siddhi Motion, with Edgewise AI and the Smart Cell platform.*"
+"And I," said Nitin slowly, "am the front door. The customer calls me. The bill comes from me. The name on the proposal is *Shreyansh Automation, with Klyff AI and the Smart Cell platform.*"
 
 Vikas was quiet for a moment. Then he nodded.
 
@@ -85,7 +85,7 @@ Nitin looked at his paratha for a long time.
 
 "Which?"
 
-"If a camera mistake causes a penalty, Edgewise pays. If an arm failure causes a penalty, I pay. If the platform loses data, the new company pays. Nobody hides behind anybody."
+"If a camera mistake causes a penalty, Klyff pays. If an arm failure causes a penalty, I pay. If the platform loses data, the new company pays. Nobody hides behind anybody."
 
 "Agreed," said Vikas and Mayank together.
 
@@ -101,7 +101,7 @@ He told them about Sonu. About the technician's shirt, and the pay rise Harpreet
 
 Nitin nodded slowly. "My technicians can train them. Bhupinder can help."
 
-"Edgewise can certify them," said Vikas. "A proper certificate. Something they can show the next employer."
+"Klyff can certify them," said Vikas. "A proper certificate. Something they can show the next employer."
 
 ---
 
@@ -109,9 +109,9 @@ They wrote it all down that afternoon. A lawyer friend of Vikas's turned it into
 
 The proposal went to Harpreet on Monday. At the top it said:
 
-> **Siddhi Motion**
+> **Shreyansh Automation**
 > *Smart Cells for Manesar Precision Components*
-> *with Edgewise AI and the Smart Cell platform*
+> *with Klyff AI and the Smart Cell platform*
 
 Harpreet called Nitin within an hour.
 

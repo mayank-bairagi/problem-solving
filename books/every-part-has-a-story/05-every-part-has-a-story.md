@@ -55,7 +55,7 @@ He built it in three days on a cloud account, with a free trial and a lot of cof
 
 ---
 
-Meera Iyer was thirty, small, quick, with a laptop bag full of cables and a hard hat that said EDGEWISE in faded letters. She had installed edge boxes in a bottling plant in Ontario, a tyre plant in Ohio, and, she told Mayank cheerfully, "a dairy in Punjab where a buffalo ate my network cable."
+Meera Iyer was thirty, small, quick, with a laptop bag full of cables and a hard hat that said KLYFF in faded letters. She had installed edge boxes in a bottling plant in Ontario, a tyre plant in Ohio, and, she told Mayank cheerfully, "a dairy in Punjab where a buffalo ate my network cable."
 
 She and Nitin's technicians worked fourteen hours straight. By Thursday night, the arm stood beside machine four inside a yellow safety fence. The camera hung on a steel bracket in a little hood. The edge box sat in a grey metal cabinet with a fan, blinking green.
 

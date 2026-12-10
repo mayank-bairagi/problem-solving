@@ -4,7 +4,7 @@
 
 This is **fiction**, not a concept book. The concept-book rules in `../../../CLAUDE.md` (Kleppmann tables, interview Q&A, diagrams per idea) do not apply. It tells one hypothetical use case as a story: a "Smart Cell" at an auto-parts plant, built by three partners who each bring one piece.
 
-**Family Edition (branch `novel-real-names`):** people carry their real names; the events, dialogue and personalities are invented, and the companies stay fictional. Private: this branch is not pushed, because the GitHub repo is public. The story is loosely inspired by a possible partnership between a motion-control parts trader, an edge-AI company and a cloud platform architect, but no character speaks for a real person.
+**Family Edition (branch `novel-real-names`):** people and the three partner companies (Shreyansh Automation, Klyff, Leadshine) carry their real names; the events, dialogue, personalities and company details are invented. The customer (Manesar Precision) and car maker (Sakura Motors) stay fictional. Private: this branch is not pushed, because the GitHub repo is public. The story is loosely inspired by a possible partnership between a motion-control parts trader, an edge-AI company and a cloud platform architect, but no character speaks for a real person.
 
 Reading time: about 1.5 hours.
 
@@ -13,9 +13,9 @@ Reading time: about 1.5 hours.
 | Character | Who they are | What they bring |
 |---|---|---|
 | **Mayank Bairagi** | Software architect, recently out of a big mapping company. Lives in Mumbai. His sister Rajni lives in Gurugram | The cloud platform: every part's history, dashboards, an AI assistant |
-| **Nitin Vaishnav** | Mayank's sister's husband (his *jija ji*). Runs *Siddhi Motion* in Palam Vihar, Gurugram: dealer for the motion brand *Kaitong* | The robot arm, drives, installation, spares, and the customer |
-| **Vikas Hazrati** | Mayank's old boss. Co-founder of *Edgewise Labs* (Toronto and Delhi) | Edge AI: camera inspection and failure prediction inside the plant |
-| **Meera Iyer** | Edgewise's field engineer in Delhi | Makes the camera and edge box work on a real shop floor |
+| **Nitin Vaishnav** | Mayank's sister's husband (his *jija ji*). Runs *Shreyansh Automation* in Palam Vihar, Gurugram: dealer for the motion brand *Leadshine* | The robot arm, drives, installation, spares, and the customer |
+| **Vikas Hazrati** | Mayank's old boss. Co-founder of *Klyff* (Toronto and Delhi) | Edge AI: camera inspection and failure prediction inside the plant |
+| **Meera Iyer** | Klyff's field engineer in Delhi | Makes the camera and edge box work on a real shop floor |
 | **Harpreet Kaur Sandhu** | Owner of *Manesar Precision Components*, which machines steering knuckles | The problem, the money, and the hardest questions |
 | **Bhupinder Singh** | Harpreet's maintenance head, 26 years on CNC machines | Doubt, then trust |
 | **Sonu Yadav** | Night-shift machine operator, 23 | The person everyone forgets to ask |

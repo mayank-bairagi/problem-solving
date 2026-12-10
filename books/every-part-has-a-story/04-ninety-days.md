@@ -40,7 +40,7 @@ Harpreet looked at them for a long time.
 
 This was the part they had argued about for three nights.
 
-"For one cell," Nitin said, "the arm, gripper, safety fence, installation: eleven lakh. That is one time. Edgewise's camera and edge box with the AI: a monthly fee. Mayank's platform: a monthly fee."
+"For one cell," Nitin said, "the arm, gripper, safety fence, installation: eleven lakh. That is one time. Klyff's camera and edge box with the AI: a monthly fee. Mayank's platform: a monthly fee."
 
 "How much monthly?"
 
@@ -88,7 +88,7 @@ They wrote it together. It took forty minutes and two cups of tea. In the end, t
 > 4. **People:** The night operator on machine 4 is trained as a cell technician, at a technician's pay.
 >
 > If 1, 3 and 4 are met, Manesar Precision buys the cell and talks about more.
-> If not, Siddhi Motion removes everything at no cost.
+> If not, Shreyansh Automation removes everything at no cost.
 
 Harpreet read it twice. Then she signed it, and pushed the pen to Nitin.
 

@@ -4,7 +4,7 @@ Vikas Hazrati had been Mayank's boss for nine years.
 
 Back then, Vikas ran a software consultancy in Noida that grew from five people in a rented flat to two hundred in a glass building. He had hired Mayank as a nervous young developer and, over the years, turned him into an architect. He taught him that good software starts with a good question, that you should write the design down before the code, and that you should never, ever promise a customer a date on the first call.
 
-Two years ago, Vikas had moved to Canada. Last year, Mayank had seen on LinkedIn that he'd co-founded a company called *Edgewise Labs*. Something about AI and factories.
+Two years ago, Vikas had moved to Canada. Last year, Mayank had seen on LinkedIn that he'd co-founded a company called *Klyff*. Something about AI and factories.
 
 It was nine in the evening in Gurugram, so ten-thirty in the morning in Toronto. Vikas picked up on the second ring.
 
@@ -29,7 +29,7 @@ When Mayank finished, Vikas leaned back.
 > - [But what is a neural network?](https://www.youtube.com/watch?v=aircAruvnKk) (3Blue1Brown): what an AI "model" actually is; the best first video on machine learning.
 > - [What happens when edge computing with AI comes to the shop floor?](https://www.youtube.com/watch?v=UISrhpzY2F8) (Engineering TV): why AI runs next to the machine instead of in the cloud.
 
-"Do you know what Edgewise does?"
+"Do you know what Klyff does?"
 
 "Something with AI in factories."
 
@@ -79,7 +79,7 @@ For a moment, none of them spoke.
 
 "Who installs all this?" Vikas asked finally. "My team is in Toronto. I have one field engineer in Delhi, Meera."
 
-"I do," said Nitin. "My technicians install drives in fifty plants a year. And if something breaks at two in the morning, my van is there by six. Kaitong spares, from my godown."
+"I do," said Nitin. "My technicians install drives in fifty plants a year. And if something breaks at two in the morning, my van is there by six. Leadshine spares, from my godown."
 
 "And who sells it?"
 

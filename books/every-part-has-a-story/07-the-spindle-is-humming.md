@@ -66,7 +66,7 @@ So that evening, sitting at the dining table, he built a small assistant. Nothin
 - **Cell history**: what had the machine been doing, and what were the warnings?
 - **Production plan**: which orders were due, and which shifts were planned?
 - **Maintenance log**: what had been fixed, and when?
-- **Siddhi Motion stock**: what spares did Nitin have in his godown, and how fast could they reach the plant?
+- **Shreyansh Automation stock**: what spares did Nitin have in his godown, and how fast could they reach the plant?
 
 The assistant could only answer from what those doors showed it. And every answer had to say where it came from.
 
@@ -83,7 +83,7 @@ The answer came in a few seconds:
 > - The Sakura order SK-1142 (due Friday) needs 1,600 more knuckles. Machines 3, 5 and 7 can cover the shortfall if they run Thursday's second shift. *(Production plan)*
 > - The spindle warning shows a rising trend, with an estimated 4–7 days to failure. *(Cell 4 edge data)*
 > - The last bearing replacement on machine 4 was 26 months ago. *(Maintenance log)*
-> - **Siddhi Motion has 2 bearing kits for this spindle model in its Palam Vihar godown.** Delivery to Manesar is about 2 hours. *(Siddhi stock)*
+> - **Shreyansh Automation has 2 bearing kits for this spindle model in its Palam Vihar godown.** Delivery to Manesar is about 2 hours. *(Shreyansh stock)*
 >
 > Estimated downtime: 8 hours if the bearing alone is replaced; 2–3 weeks if the shaft is damaged after a failure.
 
@@ -125,7 +125,7 @@ The story of part `MP-4-012918`, the first part made after the repair, had one m
 
 ```
 05:41:07  MaintenanceCompleted  machine=4  work=spindle_bearing_replaced
-          kit=Siddhi stock #SB-88  technician=Bhupinder Singh
+          kit=Shreyansh stock #SB-88  technician=Bhupinder Singh
           triggered_by=EdgeWarning W-0007
 ```
 

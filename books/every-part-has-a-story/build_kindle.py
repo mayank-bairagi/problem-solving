@@ -161,18 +161,18 @@ blockquote { margin: 0.8em 0.6em; padding-left: 0.6em; border-left: 3px solid #9
 
 FRONT = """# About This Book
 
-This is the Family Edition: a work of fiction that uses the real first names of the family and friends who inspired it. The events, dialogue and personalities are invented, and the companies are fictional. It is a private copy, not for publishing. The story imagines how three partners, a motion-control dealer, an edge-AI company and a cloud platform architect, might build something together for one auto-parts plant.
+This is the Family Edition: a work of fiction that uses the real first names of the family and friends who inspired it. The partner companies also carry their real names. The events, dialogue, personalities and company details are invented; the customer and car maker are fictional. It is a private copy, not for publishing. The story imagines how three partners, a motion-control dealer, an edge-AI company and a cloud platform architect, might build something together for one auto-parts plant.
 
 Some sections begin with a **Watch first** note linking a short YouTube video, for readers new to manufacturing or machine learning. The full list is at the end of the book.
 
 ## The Cast
 
 - **Mayank Bairagi**: software architect, just out of a big mapping company. Builds the cloud platform.
-- **Nitin Vaishnav**: Mayank's sister's husband. Runs Siddhi Motion in Gurugram, dealer for the motion brand Kaitong. Brings the robot arm and the customer.
-- **Vikas Hazrati**: Mayank's old boss, co-founder of Edgewise Labs in Toronto. Brings the edge AI.
+- **Nitin Vaishnav**: Mayank's sister's husband. Runs Shreyansh Automation in Gurugram, dealer for the motion brand Leadshine. Brings the robot arm and the customer.
+- **Vikas Hazrati**: Mayank's old boss, co-founder of Klyff in Toronto. Brings the edge AI.
 - **Rajni**: Mayank's sister, Nitin's wife.
 - **Ritu**: Mayank's wife, in Mumbai.
-- **Meera Iyer**: Edgewise's field engineer in Delhi.
+- **Meera Iyer**: Klyff's field engineer in Delhi.
 - **Harpreet Kaur Sandhu**: owner of Manesar Precision Components.
 - **Bhupinder Singh**: Harpreet's maintenance head.
 - **Sonu Yadav**: night-shift operator, 23.
