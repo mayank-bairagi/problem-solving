@@ -83,7 +83,7 @@ Numbers that must agree across chapters:
 python3 build_kindle.py
 ```
 
-writes `build/every-part-has-a-story.epub`. The script is adapted from `traffic-speeds`. It renders the diagrams to PNG with headless Chrome, enlarged and darkened for e-ink. It draws a cover, adds an "About This Book" page with the cast and a Watch List appendix, then runs `pandoc`. Pandoc can be on the PATH, under `build/tools/`, or under `../traffic-speeds/build/tools/`. The 2026-12-10 build passed EPUBCheck 5.4.0 with no errors or warnings. `build/` is not kept in git.
+writes `build/every-part-has-a-story.epub` and copies it to `every-part-has-a-story.epub` in this folder. That copy is committed, so the book can be downloaded from GitHub and sent to a Kindle. The script is adapted from `traffic-speeds`. It renders the diagrams to PNG with headless Chrome, enlarged and darkened for e-ink. It draws a cover, adds an "About This Book" page with the cast and a Watch List appendix, then runs `pandoc`. Pandoc can be on the PATH, under `build/tools/`, or under `../traffic-speeds/build/tools/`. The 2026-12-10 build passed EPUBCheck 5.4.0 with no errors or warnings. The rest of `build/` is not kept in git.
 
 ## Status
 

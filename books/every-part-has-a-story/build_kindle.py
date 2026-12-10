@@ -227,6 +227,8 @@ def main():
          "--metadata", f"author={AUTHOR}", "--metadata", "lang=en-IN"] + files,
         check=True)
     print(f"wrote {OUT} ({os.path.getsize(OUT) / 1e6:.1f} MB, {len(chapters)} chapters)")
+    shutil.copy2(OUT, os.path.join(BOOK, os.path.basename(OUT)))   # committed copy, for Send to Kindle
+    print(f"copied to {os.path.join(BOOK, os.path.basename(OUT))}")
 
 
 def write(path, text):
