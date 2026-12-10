@@ -95,7 +95,7 @@ Still from memory: Evans and Vernon chapter numbers and pattern names in Chapter
 python3 build_kindle.py
 ```
 
-writes `build/can-we-trust-this-result.epub`. The script renders every SVG in `diagrams/` to PNG with headless Chrome, draws a cover, and runs `pandoc` over the chapters in order, with a divider page before each part. It needs `google-chrome`, and `pandoc` on the PATH or unpacked under `build/tools/` (it also finds the copy under `../traffic-speeds/build/tools/`).
+writes `build/can-we-trust-this-result.epub` and copies it to `can-we-trust-this-result.epub` in this folder. That copy is committed, so the book can be downloaded from GitHub and sent to a Kindle. The script renders every SVG in `diagrams/` to PNG with headless Chrome, draws a cover, and runs `pandoc` over the chapters in order, with a divider page before each part. It needs `google-chrome`, and `pandoc` on the PATH or unpacked under `build/tools/` (it also finds the copy under `../traffic-speeds/build/tools/`).
 
 **Diagrams are enlarged for e-ink.** The source SVGs stay as they are; only the ebook renders change. Labels are drawn about 1.3× larger (at least 18 px on the 1040 px canvas), grey text is darkened to black, and lines are 1.6× thicker. A label that would then overflow its box or the canvas is shrunk back until it fits, never below its original size, and the canvas grows if the bottom caption needs room. Rendering is two passes (fit, then screenshot the static result) so Chrome never captures a half-painted frame. Readers can also double-tap or press and hold a diagram on most Kindles to view it full screen.
 
