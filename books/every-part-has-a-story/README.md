@@ -4,7 +4,7 @@
 
 This is **fiction**, not a concept book. The concept-book rules in `../../../CLAUDE.md` (Kleppmann tables, interview Q&A, diagrams per idea) do not apply. It tells one hypothetical use case as a story: a "Smart Cell" at an auto-parts plant, built by three partners who each bring one piece.
 
-**Family Edition (branch `novel-real-names`):** people and the three partner companies (Shreyansh Automation, Klyff, Leadshine) carry their real names; the events, dialogue, personalities and company details are invented. The customer (Manesar Precision) and car maker (Sakura Motors) stay fictional. Private: this branch is not pushed, because the GitHub repo is public. The story is loosely inspired by a possible partnership between a motion-control parts trader, an edge-AI company and a cloud platform architect, but no character speaks for a real person.
+**Family Edition (branch `novel-real-names`):** people and the three partner companies (Shreyansh Automation, Klyff, Leadshine) carry their real names; the events, dialogue, personalities and company details are invented. The customer (Manesar Precision) and car maker (Sakura Motors) stay fictional. This branch is on GitHub, in a public repo. The book is labelled fiction, and the companies' details are invented. The story is loosely inspired by a possible partnership between a motion-control parts trader, an edge-AI company and a cloud platform architect, but no character speaks for a real person.
 
 Reading time: about 1.5 hours.
 
