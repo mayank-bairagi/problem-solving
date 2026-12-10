@@ -11,3 +11,6 @@ books/*/build/
 # Python bytecode
 __pycache__/
 *.pyc
+
+# Private interview prep (repo is public)
+books/*/interview-notes/
