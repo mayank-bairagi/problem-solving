@@ -32,7 +32,7 @@ He opened his black folder and took out a printed page.
 
 ---
 
-Harpreet had practised this part with Manav for a week. But when the moment came, she didn't use the speech. She simply walked to the cell, picked a part from the green bin, and handed it to Mr. Ishikawa.
+Harpreet had practised this part with Mayank for a week. But when the moment came, she didn't use the speech. She simply walked to the cell, picked a part from the green bin, and handed it to Mr. Ishikawa.
 
 "Choose any part, Ishikawa-san. Any part from machine four, from any day since December. Read me its number."
 
@@ -40,7 +40,7 @@ Mr. Ishikawa turned the knuckle in his fingers, found the small laser-marked cod
 
 "MP-4-028417."
 
-Harpreet went to the tablet hanging by the fence, the one Sonu used, and typed it in. Two fingers, slowly. She did not let Manav touch it.
+Harpreet went to the tablet hanging by the fence, the one Sonu used, and typed it in. Two fingers, slowly. She did not let Mayank touch it.
 
 The story appeared on the screen:
 
@@ -66,25 +66,25 @@ Mr. Ishikawa leaned in very close to the screen, the way some people read the sm
 
 "The version of the inspection model."
 
-"Version seven," said Harpreet. "We retrained it in January after a coolant change. Every change to the model is recorded. Manav, show him."
+"Version seven," said Harpreet. "We retrained it in January after a coolant change. Every change to the model is recorded. Mayank, show him."
 
-Manav showed him a second screen: a short, plain list of every model version, when it went live, what it was trained on, and the hand-check results that proved it was better than the last one.
+Mayank showed him a second screen: a short, plain list of every model version, when it went live, what it was trained on, and the hand-check results that proved it was better than the last one.
 
 Mr. Ishikawa read the list. Then he took off his glasses, cleaned them slowly with a cloth, and put them back on.
 
 "One more question," he said.
 
-Harpreet's face did not change. Manav's stomach did.
+Harpreet's face did not change. Mayank's stomach did.
 
 ---
 
 "Last month," said Mr. Ishikawa, "Sakura found one burr on a part from your plant. Only one. A small one. It was reported to you on the nineteenth of February. Part number..." He checked his folder. "MP-9-011260."
 
-The room went very still. Manav saw Bhupinder, at the back, close his eyes.
+The room went very still. Mayank saw Bhupinder, at the back, close his eyes.
 
 "Your system," said Mr. Ishikawa, "should have stopped this. Why did it not?"
 
-Harpreet typed the number. Her hand, Manav noticed, was perfectly steady.
+Harpreet typed the number. Her hand, Mayank noticed, was perfectly steady.
 
 The screen showed a short, almost empty story:
 
@@ -116,11 +116,11 @@ He bowed slightly, and walked toward the door. Then he turned back.
 
 When the white car had gone, nobody said anything for a while.
 
-Then Naveen started laughing, the big laugh. Then Meera, who had been hiding in the canteen all morning, ran out and hugged Sonu, who went red to his ears again. Bhupinder shook Manav's hand with both of his.
+Then Nitin started laughing, the big laugh. Then Meera, who had been hiding in the canteen all morning, ran out and hugged Sonu, who went red to his ears again. Bhupinder shook Mayank's hand with both of his.
 
 Harpreet stood alone by the yellow fence, watching the arm load another casting.
 
-Manav went and stood beside her.
+Mayank went and stood beside her.
 
 "You knew about the machine-nine part," he said. "Before the audit. You didn't tell us."
 

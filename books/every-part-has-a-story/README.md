@@ -4,7 +4,7 @@
 
 This is **fiction**, not a concept book. The concept-book rules in `../../../CLAUDE.md` (Kleppmann tables, interview Q&A, diagrams per idea) do not apply. It tells one hypothetical use case as a story: a "Smart Cell" at an auto-parts plant, built by three partners who each bring one piece.
 
-All people and companies are invented. The story is loosely inspired by a possible partnership between a motion-control parts trader, an edge-AI company and a cloud platform architect, but no character speaks for a real person.
+**Family Edition (branch `novel-real-names`):** people carry their real names; the events, dialogue and personalities are invented, and the companies stay fictional. Private: this branch is not pushed, because the GitHub repo is public. The story is loosely inspired by a possible partnership between a motion-control parts trader, an edge-AI company and a cloud platform architect, but no character speaks for a real person.
 
 Reading time: about 1.5 hours.
 
@@ -12,26 +12,26 @@ Reading time: about 1.5 hours.
 
 | Character | Who they are | What they bring |
 |---|---|---|
-| **Manav Rathore** | Software architect, recently out of a big mapping company. Lives in Mumbai. His sister Rekha lives in Gurugram | The cloud platform: every part's history, dashboards, an AI assistant |
-| **Naveen Jain** | Manav's sister's husband (his *jija ji*). Runs *Siddhi Motion* in Palam Vihar, Gurugram: dealer for the motion brand *Kaitong* | The robot arm, drives, installation, spares, and the customer |
-| **Vivek Anand** | Manav's old boss. Co-founder of *Edgewise Labs* (Toronto and Delhi) | Edge AI: camera inspection and failure prediction inside the plant |
+| **Mayank Bairagi** | Software architect, recently out of a big mapping company. Lives in Mumbai. His sister Rajni lives in Gurugram | The cloud platform: every part's history, dashboards, an AI assistant |
+| **Nitin Vaishnav** | Mayank's sister's husband (his *jija ji*). Runs *Siddhi Motion* in Palam Vihar, Gurugram: dealer for the motion brand *Kaitong* | The robot arm, drives, installation, spares, and the customer |
+| **Vikas Hazrati** | Mayank's old boss. Co-founder of *Edgewise Labs* (Toronto and Delhi) | Edge AI: camera inspection and failure prediction inside the plant |
 | **Meera Iyer** | Edgewise's field engineer in Delhi | Makes the camera and edge box work on a real shop floor |
 | **Harpreet Kaur Sandhu** | Owner of *Manesar Precision Components*, which machines steering knuckles | The problem, the money, and the hardest questions |
 | **Bhupinder Singh** | Harpreet's maintenance head, 26 years on CNC machines | Doubt, then trust |
 | **Sonu Yadav** | Night-shift machine operator, 23 | The person everyone forgets to ask |
-| **Rekha Jain** | Manav's sister, Naveen's wife | The family table where the platform is built |
-| **Ritika Rathore** | Manav's wife, in Mumbai | Names the platform *Kahani* |
+| **Rajni** | Mayank's sister, Nitin's wife | The family table where the platform is built |
+| **Ritu** | Mayank's wife, in Mumbai | Names the platform *Kahani* |
 | **Mr. Ishikawa** | Supplier-quality auditor at *Sakura Motors India* | The audit that decides everything |
 
 ## Chapters
 
 | # | Chapter | What happens | The idea underneath |
 |---|---|---|---|
-| 1 | [The Box in the Godown](01-the-box-in-the-godown.md) | Manav, between jobs, sees the robot arm Naveen wants to sell | A product is not a solution |
-| 2 | [Four Thousand Knuckles](02-four-thousand-knuckles.md) | Harpreet's batch comes back from Sakura Motors; Naveen's pitch fails | Find the customer's real pain |
-| 3 | [A Call to Toronto](03-a-call-to-toronto.md) | Manav calls Vivek; the three draw the Smart Cell on a napkin | Three partial answers make one whole one |
+| 1 | [The Box in the Godown](01-the-box-in-the-godown.md) | Mayank, between jobs, sees the robot arm Nitin wants to sell | A product is not a solution |
+| 2 | [Four Thousand Knuckles](02-four-thousand-knuckles.md) | Harpreet's batch comes back from Sakura Motors; Nitin's pitch fails | Find the customer's real pain |
+| 3 | [A Call to Toronto](03-a-call-to-toronto.md) | Mayank calls Vikas; the three draw the Smart Cell on a napkin | Three partial answers make one whole one |
 | 4 | [Ninety Days](04-ninety-days.md) | Harpreet's deal: one cell, ninety days, or take it all away | Start with a pilot that can fail cheaply |
-| 5 | [Every Part Has a Story](05-every-part-has-a-story.md) | Manav builds the part history; the Wi-Fi drops at night | Events, offline buffers, duplicates |
+| 5 | [Every Part Has a Story](05-every-part-has-a-story.md) | Mayank builds the part history; the Wi-Fi drops at night | Events, offline buffers, duplicates |
 | 6 | [The Camera That Saw Too Much](06-the-camera-that-saw-too-much.md) | The AI rejects good parts; Meera finds out why | Real-world AI needs real-world data |
 | 7 | [The Spindle Is Humming](07-the-spindle-is-humming.md) | The edge box predicts a failure nobody believes | Prediction is only useful if it becomes action |
 | 8 | [The Audit](08-the-audit.md) | Mr. Ishikawa asks for one part's life story | Traceability wins contracts |

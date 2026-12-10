@@ -5,7 +5,7 @@
 > - [Identifying Bearing Faults Through Vibration Analysis](https://www.youtube.com/watch?v=pe3fwH5oZz4) (Tractian): how vibration reveals a failing bearing.
 > - [Bearing Replacement within the 4 Stages of Bearing Failure](https://www.youtube.com/watch?v=axBCFJVhGgU) (Acoem USA): why there is a window to fix a bearing before it fails.
 
-The warning came on a Tuesday in January, at 2:14 in the afternoon, while Manav was eating rajma chawal.
+The warning came on a Tuesday in January, at 2:14 in the afternoon, while Mayank was eating rajma chawal.
 
 His phone buzzed. A message from the platform, the kind he had built in a hurry in week two and almost forgotten:
 
@@ -19,7 +19,7 @@ He put down his spoon and called Meera.
 
 "How sure?"
 
-"Not sure. Likely. It matches what we've seen in Ohio twice." She paused. "And Manav, Naveen told me that on your very first visit, Bhupinder said the spindle on four was making a noise."
+"Not sure. Likely. It matches what we've seen in Ohio twice." She paused. "And Mayank, Nitin told me that on your very first visit, Bhupinder said the spindle on four was making a noise."
 
 ---
 
@@ -27,11 +27,11 @@ Bhupinder did not believe it.
 
 "Machine is running fine," he said, standing next to machine four with his arms crossed. "Parts are good. Noise is the same noise as always."
 
-"The computer says the bearing is failing," said Naveen carefully.
+"The computer says the bearing is failing," said Nitin carefully.
 
 "Twenty-six years," said Bhupinder, tapping his own ear, "I have listened to spindles. When a bearing is going, I hear it. I don't need a computer to tell me." He listened for a moment, head tilted. "This one is humming. Humming is fine. Grinding is bad."
 
-"How long between humming and grinding?" Manav asked.
+"How long between humming and grinding?" Mayank asked.
 
 Bhupinder hesitated. "Sometimes weeks. Sometimes..." He shrugged. "Sometimes it goes in one night."
 
@@ -39,13 +39,13 @@ Bhupinder hesitated. "Sometimes weeks. Sometimes..." He shrugged. "Sometimes it 
 
 "The spindle seizes. Sometimes it damages the shaft. Then we wait for a new spindle cartridge from the manufacturer. Two weeks, three weeks. Machine four stops completely." He looked at the machine like an old friend. "Last time it happened on machine nine, we lost nineteen days."
 
-Nineteen days. Manav did the maths. At four thousand rupees an hour, close to eighteen lakh of lost production, plus overtime on other machines, plus the risk of a late Sakura delivery.
+Nineteen days. Mayank did the maths. At four thousand rupees an hour, close to eighteen lakh of lost production, plus overtime on other machines, plus the risk of a late Sakura delivery.
 
 "Bhupinder ji," he said, "I'm not asking you to trust the computer instead of your ears. I'm asking whether we can open it up and look. Before it decides for us."
 
 ---
 
-This was where Manav learned something his years in the cloud had never taught him.
+This was where Mayank learned something his years in the cloud had never taught him.
 
 A warning is only useful if somebody can act on it. And acting on it, in a real plant, is not one decision. It is five.
 
@@ -61,18 +61,18 @@ A warning is only useful if somebody can act on it. And acting on it, in a real 
 
 He had built a platform that could raise an alarm. He had not built a platform that could *help people decide what to do about it*.
 
-So that evening, sitting at the dining table, he built a small assistant. Nothing fancy. A chat box on the dashboard, connected to an AI model. But the AI could not just make things up. Manav gave it a few careful tools, the way he had built AI agents at his old company, each one a door into a real source of facts:
+So that evening, sitting at the dining table, he built a small assistant. Nothing fancy. A chat box on the dashboard, connected to an AI model. But the AI could not just make things up. Mayank gave it a few careful tools, the way he had built AI agents at his old company, each one a door into a real source of facts:
 
 - **Cell history**: what had the machine been doing, and what were the warnings?
 - **Production plan**: which orders were due, and which shifts were planned?
 - **Maintenance log**: what had been fixed, and when?
-- **Siddhi Motion stock**: what spares did Naveen have in his godown, and how fast could they reach the plant?
+- **Siddhi Motion stock**: what spares did Nitin have in his godown, and how fast could they reach the plant?
 
 The assistant could only answer from what those doors showed it. And every answer had to say where it came from.
 
 ![From an edge warning to a repair, through the assistant and its sources](diagrams/07-warning-to-action.svg)
 
-At nine that night, Harpreet, Bhupinder, Naveen and Manav stood around a screen in the glass office. Harpreet typed, two fingers, slowly:
+At nine that night, Harpreet, Bhupinder, Nitin and Mayank stood around a screen in the glass office. Harpreet typed, two fingers, slowly:
 
 > *Machine 4 spindle warning. When can we fix it with the least loss?*
 
@@ -89,9 +89,9 @@ The answer came in a few seconds:
 
 Nobody said anything for a moment.
 
-"You have the bearing kits?" Bhupinder asked Naveen. "The manufacturer always says two weeks."
+"You have the bearing kits?" Bhupinder asked Nitin. "The manufacturer always says two weeks."
 
-"I stock them," said Naveen, a little proudly. "Half my customers run these spindles. I always keep two."
+"I stock them," said Nitin, a little proudly. "Half my customers run these spindles. I always keep two."
 
 Harpreet looked at Bhupinder.
 
@@ -105,7 +105,7 @@ Bhupinder looked at the screen for a long time. Then at the machine. Then at his
 
 On Wednesday at 10:15 p.m., machine four went quiet for the first time since the pilot began. The arm folded itself into its resting pose. Sonu put a sign on the yellow fence: **MAINTENANCE: DO NOT START.**
 
-Naveen's van arrived at 10:40 with the bearing kit. Bhupinder and two of his team took the spindle cartridge apart on a clean steel table under a bright lamp, every screw placed in a row.
+Nitin's van arrived at 10:40 with the bearing kit. Bhupinder and two of his team took the spindle cartridge apart on a clean steel table under a bright lamp, every screw placed in a row.
 
 At 1:30 in the morning, Bhupinder lifted out the old bearing and held it up to the light.
 
@@ -129,7 +129,7 @@ The story of part `MP-4-012918`, the first part made after the repair, had one m
           triggered_by=EdgeWarning W-0007
 ```
 
-Manav looked at that line for a long time. It said, in one sentence, what the three of them were for. A warning from Vivek's edge box. A decision helped by Manav's platform. A spare from Naveen's godown. And a human, Bhupinder, with his own hands on the machine.
+Mayank looked at that line for a long time. It said, in one sentence, what the three of them were for. A warning from Vikas's edge box. A decision helped by Mayank's platform. A spare from Nitin's godown. And a human, Bhupinder, with his own hands on the machine.
 
 ---
 

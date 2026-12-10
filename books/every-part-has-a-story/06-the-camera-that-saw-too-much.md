@@ -25,19 +25,19 @@ Harpreet put the knuckle down and picked up her phone.
 
 ---
 
-The emergency call happened at noon. Naveen from the plant floor. Manav from the dining table. Vivek from Toronto at half past one in the morning, in a T-shirt, looking like a man who had been woken by a phone ringing on his pillow.
+The emergency call happened at noon. Nitin from the plant floor. Mayank from the dining table. Vikas from Toronto at half past one in the morning, in a T-shirt, looking like a man who had been woken by a phone ringing on his pillow.
 
-"A hundred and three good parts in the red bin," Naveen said. "Madam says if she wanted a machine that throws away good parts, she could hire one more tired operator."
+"A hundred and three good parts in the red bin," Nitin said. "Madam says if she wanted a machine that throws away good parts, she could hire one more tired operator."
 
-"What's the false reject rate?" Vivek asked. His voice was calm, but he was rubbing his eyes hard.
+"What's the false reject rate?" Vikas asked. His voice was calm, but he was rubbing his eyes hard.
 
-Manav already had it. The platform kept every verdict, and Bhupinder's hand checks went in as correction events, just like Mrs. Batra's books. "In the first week, almost zero. In the last four days, about seven percent of good parts rejected. It started on Thursday afternoon."
+Mayank already had it. The platform kept every verdict, and Bhupinder's hand checks went in as correction events, just like Mrs. Batra's books. "In the first week, almost zero. In the last four days, about seven percent of good parts rejected. It started on Thursday afternoon."
 
 "What changed on Thursday afternoon?"
 
 Nobody knew.
 
-"Meera's driving there now," said Vivek. "Don't touch anything."
+"Meera's driving there now," said Vikas. "Don't touch anything."
 
 ---
 
@@ -67,15 +67,15 @@ Bhupinder looked at the screen for a long time.
 
 The fix took a week, and it was not one fix but three.
 
-**First, the light.** Meera added a small air-blower that puffed the part dry for half a second before the camera looked, and changed the lighting to come from the side, so a wet film didn't glow the same way a sharp curl of metal did. Naveen found her a blower motor from his own godown.
+**First, the light.** Meera added a small air-blower that puffed the part dry for half a second before the camera looked, and changed the lighting to come from the side, so a wet film didn't glow the same way a sharp curl of metal did. Nitin found her a blower motor from his own godown.
 
-**Second, the data.** Every part that went in the red bin now got checked by hand, by Sonu, who had been moved to a new job: *cell technician, trainee*. He used a magnifying lamp and a simple tablet app Manav built in an evening. Each part: tap GOOD or tap BURR. Each tap became an event in the part's story. Meera also pulled extra parts from the green bin on purpose, shiny ones and dull ones. In five days, Sonu labelled nine hundred parts.
+**Second, the data.** Every part that went in the red bin now got checked by hand, by Sonu, who had been moved to a new job: *cell technician, trainee*. He used a magnifying lamp and a simple tablet app Mayank built in an evening. Each part: tap GOOD or tap BURR. Each tap became an event in the part's story. Meera also pulled extra parts from the green bin on purpose, shiny ones and dull ones. In five days, Sonu labelled nine hundred parts.
 
-"He's faster than me," Meera told Manav on the phone. "And more careful. He says it's because he knows what a burr feels like at three in the morning."
+"He's faster than me," Meera told Mayank on the phone. "And more careful. He says it's because he knows what a burr feels like at three in the morning."
 
 Meera sent those nine hundred labelled images to Toronto. Edgewise retrained the model on them: the old dull-coolant images *and* the new shiny ones. The new model went back to the edge box on Sunday night.
 
-**Third, the rule.** Manav added one line to the platform: if the red-bin rate on any cell rises above double its normal level for more than two hours, send a message to Bhupinder, Meera and him. "We found this problem in four days because Bhupinder looked in the red bin," he said. "Next time, the system should look first."
+**Third, the rule.** Mayank added one line to the platform: if the red-bin rate on any cell rises above double its normal level for more than two hours, send a message to Bhupinder, Meera and him. "We found this problem in four days because Bhupinder looked in the red bin," he said. "Next time, the system should look first."
 
 By the following Wednesday, false rejects were down to about one part in a thousand. Real burrs were still being caught.
 
@@ -83,25 +83,25 @@ By the following Wednesday, false rejects were down to about one part in a thous
 
 > **Watch first, if this is new to you:** [Federated Learning: Machine Learning on Decentralized Data (Google I/O '19)](https://www.youtube.com/watch?v=89BGjQYA0uE) (TensorFlow): training one model across many sites without moving their data.
 
-That night, Vivek called Manav alone.
+That night, Vikas called Mayank alone.
 
 "You know what we learned this week?" he said.
 
 "That cheap coolant is expensive?"
 
-Vivek laughed. "That too. No. We learned that every factory is a slightly different world. Different coolant, different lights, different dust, different parts. A model trained in Ohio doesn't know Manesar. And when we have ten plants, each one will teach the model something new."
+Vikas laughed. "That too. No. We learned that every factory is a slightly different world. Different coolant, different lights, different dust, different parts. A model trained in Ohio doesn't know Manesar. And when we have ten plants, each one will teach the model something new."
 
 "So we collect all the images from every plant into one place and train on all of them."
 
-"That's the obvious answer," said Vivek. "Now imagine you go to Harpreet and say: *Madam, we would like to send photos of every part you make to a server, where they will sit next to photos from the plant in Pune that wants your Sakura contract.*"
+"That's the obvious answer," said Vikas. "Now imagine you go to Harpreet and say: *Madam, we would like to send photos of every part you make to a server, where they will sit next to photos from the plant in Pune that wants your Sakura contract.*"
 
-Manav winced. "She would throw me out."
+Mayank winced. "She would throw me out."
 
 "She would throw you out. So we do something else. It's called **federated learning**. Each plant's edge box learns from its own images, locally. It never sends the images out. It only sends what it learned, small number updates to the model. We combine the lessons from all plants in Toronto and send the improved model back to everyone. Every plant gets smarter. No plant sees anyone else's parts."
 
-"Like ten students who each study a different chapter," said Manav, "and only share their notes, not their textbooks."
+"Like ten students who each study a different chapter," said Mayank, "and only share their notes, not their textbooks."
 
-"I'm stealing that," said Vivek.
+"I'm stealing that," said Vikas.
 
 ![Federated learning: plants share model updates, never images](diagrams/06-federated.svg)
 

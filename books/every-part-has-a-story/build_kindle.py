@@ -16,9 +16,9 @@ BOOK = os.path.dirname(os.path.abspath(__file__))
 BUILD = os.path.join(BOOK, "build")
 PNG = os.path.join(BUILD, "png")
 MD = os.path.join(BUILD, "md")
-OUT = os.path.join(BUILD, "every-part-has-a-story.epub")
+OUT = os.path.join(BUILD, "every-part-has-a-story-family-edition.epub")
 
-TITLE = "Every Part Has a Story"
+TITLE = "Every Part Has a Story: Family Edition"
 SUBTITLE = "A short novel about a robot arm, a camera, a cloud, and three people who needed each other"
 AUTHOR = "Mayank Bairagi"
 SCALE = 2          # PNG pixels per SVG unit; 2 keeps text sharp on e-ink
@@ -132,7 +132,7 @@ def make_cover():
 <text x="800" y="1442" font-size="54" text-anchor="middle" fill="#111">camera</text>
 <text x="1260" y="1442" font-size="54" text-anchor="middle" fill="#111">cloud</text>
 <text x="800" y="1720" font-size="48" font-style="italic" text-anchor="middle" fill="#444">Robotics · edge AI · a story for every part</text>
-<text x="800" y="1800" font-size="48" font-style="italic" text-anchor="middle" fill="#444">A fiction about building something together</text>
+<text x="800" y="1800" font-size="48" font-style="italic" text-anchor="middle" fill="#444">Family Edition</text>
 <text x="800" y="2300" font-size="70" text-anchor="middle" fill="#111">{AUTHOR}</text>
 </svg>'''
     src = os.path.join(BUILD, "cover.svg")
@@ -161,23 +161,23 @@ blockquote { margin: 0.8em 0.6em; padding-left: 0.6em; border-left: 3px solid #9
 
 FRONT = """# About This Book
 
-This is a work of fiction. All people and companies are invented. The story imagines how three partners, a motion-control dealer, an edge-AI company and a cloud platform architect, might build something together for one auto-parts plant.
+This is the Family Edition: a work of fiction that uses the real first names of the family and friends who inspired it. The events, dialogue and personalities are invented, and the companies are fictional. It is a private copy, not for publishing. The story imagines how three partners, a motion-control dealer, an edge-AI company and a cloud platform architect, might build something together for one auto-parts plant.
 
 Some sections begin with a **Watch first** note linking a short YouTube video, for readers new to manufacturing or machine learning. The full list is at the end of the book.
 
 ## The Cast
 
-- **Manav Rathore**: software architect, just out of a big mapping company. Builds the cloud platform.
-- **Naveen Jain**: Manav's sister's husband. Runs Siddhi Motion in Gurugram, dealer for the motion brand Kaitong. Brings the robot arm and the customer.
-- **Vivek Anand**: Manav's old boss, co-founder of Edgewise Labs in Toronto. Brings the edge AI.
-- **Rekha Jain**: Manav's sister, Naveen's wife.
-- **Ritika Rathore**: Manav's wife, in Mumbai.
+- **Mayank Bairagi**: software architect, just out of a big mapping company. Builds the cloud platform.
+- **Nitin Vaishnav**: Mayank's sister's husband. Runs Siddhi Motion in Gurugram, dealer for the motion brand Kaitong. Brings the robot arm and the customer.
+- **Vikas Hazrati**: Mayank's old boss, co-founder of Edgewise Labs in Toronto. Brings the edge AI.
+- **Rajni**: Mayank's sister, Nitin's wife.
+- **Ritu**: Mayank's wife, in Mumbai.
 - **Meera Iyer**: Edgewise's field engineer in Delhi.
 - **Harpreet Kaur Sandhu**: owner of Manesar Precision Components.
 - **Bhupinder Singh**: Harpreet's maintenance head.
 - **Sonu Yadav**: night-shift operator, 23.
 - **Mr. Ishikawa**: supplier-quality auditor at Sakura Motors India.
-- **Mrs. Batra**: Naveen's accountant.
+- **Mrs. Batra**: Nitin's accountant.
 """
 
 

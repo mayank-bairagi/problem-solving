@@ -23,7 +23,7 @@ svg("02-three-problems.svg", 360, b)
 
 # ---------- Ch 3: the Smart Cell ----------
 b = label(520, 38, "The Smart Cell: three partners, one cell", 24, bold=True)
-row = [("Casting", "raw part"), ("Arm", "loads · Naveen"), ("CNC", "cuts"), ("Arm", "unloads · Naveen"), ("Camera", "good or bad? · Vivek")]
+row = [("Casting", "raw part"), ("Arm", "loads · Nitin"), ("CNC", "cuts"), ("Arm", "unloads · Nitin"), ("Camera", "good or bad? · Vikas")]
 xs = [15, 222, 429, 636, 843]
 for (t, s), x in zip(row, xs):
     b += box(x, 70, 182, 80, t, s, fill=GREY if t in ("Arm", "Camera") else "#fff", ts=22)
@@ -33,12 +33,12 @@ b += box(843, 200, 85, 70, "Green", "good", ts=18)
 b += box(938, 200, 87, 70, "Red", "reject", fill=GREY, ts=18)
 b += arrow(885, 152, 885, 198)
 b += arrow(981, 152, 981, 198)
-b += box(230, 230, 470, 90, "Edge box (Vivek)", "on site · sees · listens · predicts · works offline", fill=GREY, ts=22)
+b += box(230, 230, 470, 90, "Edge box (Vikas)", "on site · sees · listens · predicts · works offline", fill=GREY, ts=22)
 for x in (313, 520, 727):
     b += arrow(x, 152, 300 + (x - 313) * 0.8 + 60, 228, dash=True)
 b += arrow(465, 322, 465, 388)
 b += label(480, 362, "events", 16, anchor="start", fill="#444")
-b += box(150, 390, 630, 100, "Cloud platform (Manav)", "every part's story · dashboards · an assistant you can ask", ts=24)
+b += box(150, 390, 630, 100, "Cloud platform (Mayank)", "every part's story · dashboards · an assistant you can ask", ts=24)
 svg("03-smart-cell.svg", 515, b)
 
 # ---------- Ch 5: a part's story, from edge to cloud ----------
@@ -135,7 +135,7 @@ svg("08-two-stories.svg", 450, b)
 # ---------- Ch 9: who owns what ----------
 b = label(520, 38, "Who owns what", 24, bold=True)
 b += box(370, 70, 300, 90, "Harpreet", "the customer", fill=GREY, ts=24)
-b += box(320, 220, 400, 100, "Siddhi Motion (Naveen)", "the front door · one bill · 2 a.m. van", ts=22)
+b += box(320, 220, 400, 100, "Siddhi Motion (Nitin)", "the front door · one bill · 2 a.m. van", ts=22)
 b += arrow(520, 218, 520, 164)
 b += label(530, 195, "one relationship", 15, anchor="start", fill="#444")
 parts = [("Arm, fence, spares", "owned by Siddhi"), ("Edge box and AI models", "owned by Edgewise"), ("New platform company", "owned by all three")]
